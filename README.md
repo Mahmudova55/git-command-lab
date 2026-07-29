@@ -1,0 +1,3 @@
+Git komandalarini test edirik
+
+
